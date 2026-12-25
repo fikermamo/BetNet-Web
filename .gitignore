@@ -1,0 +1,40 @@
+# Python / Graphify local environment and generated outputs
+.venv/
+__pycache__/
+*.pyc
+graphify-out/
+.graphify*
+
+# Maven & Java build outputs
+target/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# IDE & OS metadata
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+nbproject/private/
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment & secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+storage/
+
+# Node / Vite frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
